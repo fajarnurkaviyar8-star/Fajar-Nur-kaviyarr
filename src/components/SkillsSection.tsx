@@ -91,7 +91,7 @@ export function SkillsSection() {
 
         {/* Catatan Transparansi */}
         <div className="mt-8 p-4 rounded-xl bg-white/[0.02] border border-white/5 text-xs text-white/50 text-center max-w-2xl mx-auto">
-          Seluruh keterampilan di atas disajikan sesuai dengan penggunaan riil dalam kegiatan akademik di Universitas Komputer Majenang (UNIKMA) serta proyek aplikasi yang telah diselesaikan.
+          Seluruh keterampilan di atas disajikan sesuai dengan penggunaan riil dalam kegiatan akademik di Universitas Komputama Majenang (UNIKMA) serta proyek aplikasi yang telah diselesaikan.
         </div>
 
       </div>

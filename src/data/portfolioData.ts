@@ -6,11 +6,11 @@ import advertisingWorkImg from '../assets/images/fajar_pkl_asli.jpeg';
 export const contactInfo: ContactInfo = {
   name: 'Fajar Nur Kaviyar',
   title: 'Mahasiswa Sistem Informasi & Pengembang Pemula',
-  email: 'fajarnurkaviyar8@gmail.com',
+  email: 'kforkaviyar@gmail.com',
   phoneWhatsapp: '0877 1444 2352',
   whatsappUrl: 'https://wa.me/6287714442352',
   locationGeneral: 'Majenang, Jawa Tengah, Indonesia',
-  university: 'Universitas Komputer Majenang (UNIKMA)',
+  university: 'Universitas Komputama Majenang (UNIKMA)',
   schoolOrigin: 'SMK Farmasi Majenang',
 };
 
@@ -19,14 +19,14 @@ export const heroBio = {
   name: 'Fajar',
   fullName: 'Fajar Nur Kaviyar',
   role: 'Mahasiswa Sistem Informasi & Pengembang Pemula',
-  shortSummary: 'Mahasiswa Program Studi Sistem Informasi di Universitas Komputer Majenang (UNIKMA) dengan ketertarikan mendalam pada teknologi, perancangan aplikasi desktop & basis data, serta dedikasi untuk terus belajar dan mengasah keterampilan di era digital.',
+  shortSummary: 'Mahasiswa Program Studi Sistem Informasi di Universitas Komputama Majenang (UNIKMA) dengan ketertarikan mendalam pada teknologi, perancangan aplikasi desktop & basis data, serta dedikasi untuk terus belajar dan mengasah keterampilan di era digital.',
   locationBadge: 'Berdomisili di Majenang, Indonesia',
   defaultHeroImage: heroPortraitImg,
 };
 
 export const educationList: EducationItem[] = [
   {
-    institution: 'Universitas Komputer Majenang (UNIKMA)',
+    institution: 'Universitas Komputama Majenang (UNIKMA)',
     degreeOrMajor: 'S1 Program Studi Sistem Informasi',
     period: 'Pendidikan Saat Ini',
     location: 'Majenang, Cilacap',

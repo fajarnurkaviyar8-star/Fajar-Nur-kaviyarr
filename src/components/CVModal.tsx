@@ -59,7 +59,7 @@ export function CVModal({ isOpen, onClose }: CVModalProps) {
                   {contactInfo.name}
                 </h1>
                 <p className="text-sm font-semibold text-[#FF5252] print:text-neutral-800 mt-1">
-                  Mahasiswa Sistem Informasi &bull; Universitas Komputer Majenang (UNIKMA)
+                  Mahasiswa Sistem Informasi &bull; Universitas Komputama Majenang (UNIKMA)
                 </p>
               </div>
 
@@ -87,7 +87,7 @@ export function CVModal({ isOpen, onClose }: CVModalProps) {
               Ringkasan Profil
             </h2>
             <p className="text-xs sm:text-sm text-white/80 print:text-neutral-800 leading-relaxed">
-              Mahasiswa aktif Program Studi Sistem Informasi di Universitas Komputer Majenang (UNIKMA) dengan latar belakang kejuruan dari SMK Farmasi Majenang. Memiliki ketertarikan tinggi pada pemrograman desktop, struktur basis data relasional, dan pengembangan sistem otomasi. Memiliki pengalaman kerja nyata dalam industri percetakan dan media periklanan melalui Praktik Kerja Lapangan (PKL) di CV. Mulya Mediatama Advertising yang menanamkan kedisiplinan kerja, ketelitian teknis, etos kerja tinggi, dan kerja sama tim.
+              Mahasiswa aktif Program Studi Sistem Informasi di Universitas Komputama Majenang (UNIKMA) dengan latar belakang kejuruan dari SMK Farmasi Majenang. Memiliki ketertarikan tinggi pada pemrograman desktop, struktur basis data relasional, dan pengembangan sistem otomasi. Memiliki pengalaman kerja nyata dalam industri percetakan dan media periklanan melalui Praktik Kerja Lapangan (PKL) di CV. Mulya Mediatama Advertising yang menanamkan kedisiplinan kerja, ketelitian teknis, etos kerja tinggi, dan kerja sama tim.
             </p>
           </div>
 

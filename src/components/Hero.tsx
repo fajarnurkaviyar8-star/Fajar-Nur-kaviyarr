@@ -61,7 +61,7 @@ export function Hero({ currentPhoto, onOpenPhotoModal, onOpenCV, onOpenChat }: H
               </p>
 
               <p className="text-xs sm:text-sm text-white/50">
-                Universitas Komputer Majenang (UNIKMA)
+                Universitas Komputama Majenang (UNIKMA)
               </p>
 
               <div className="pt-2 flex flex-wrap gap-3 justify-center lg:justify-start">

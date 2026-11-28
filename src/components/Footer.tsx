@@ -24,7 +24,7 @@ export function Footer({ onOpenGuide, onOpenCV, onOpenPhotoModal }: FooterProps)
               <span className="w-1.5 h-1.5 rounded-full bg-[#FF5252]"></span>
             </div>
             <p className="text-white/60">
-              Mahasiswa Sistem Informasi &bull; Universitas Komputer Majenang (UNIKMA)
+              Mahasiswa Sistem Informasi &bull; Universitas Komputama Majenang (UNIKMA)
             </p>
           </div>
 

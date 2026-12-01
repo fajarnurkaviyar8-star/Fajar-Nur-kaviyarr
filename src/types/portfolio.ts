@@ -67,5 +67,3 @@ export interface ContactInfo {
   university: string;
   schoolOrigin: string;
 }
-
-export type PhotoTargetKey = 'photo' | 'screenshot' | 'exp-mulya';

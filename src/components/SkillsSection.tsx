@@ -112,14 +112,6 @@ export function SkillsSection() {
             );
           })}
         </div>
-
-        {/* Catatan Transparansi */}
-        <div className="mt-8 p-4 rounded-xl bg-white/80 dark:bg-white/[0.02] border border-slate-200 dark:border-white/5 text-xs text-slate-500 dark:text-white/50 text-center max-w-2xl mx-auto">
-          {isId
-            ? 'Seluruh keterampilan di atas disajikan sesuai dengan penggunaan riil dalam kegiatan akademik di Universitas Komputama Majenang (UNIKMA) serta proyek aplikasi yang telah diselesaikan.'
-            : 'All skills listed above reflect real academic usage at Universitas Komputama Majenang (UNIKMA) and completed application projects.'}
-        </div>
-
       </div>
     </section>
   );

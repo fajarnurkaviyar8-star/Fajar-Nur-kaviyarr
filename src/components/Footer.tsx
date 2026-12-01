@@ -81,7 +81,9 @@ export function Footer({ onOpenGuide, onOpenCV }: FooterProps) {
             </a>
             <span>&bull;</span>
             <a
-              href={`mailto:${contactInfo.email}`}
+              href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(contactInfo.email)}`}
+              target="_blank"
+              rel="noopener noreferrer"
               className="hover:text-[#FF5252] transition-colors flex items-center gap-1"
             >
               <Mail className="w-3 h-3" />

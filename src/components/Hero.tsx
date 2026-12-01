@@ -111,8 +111,10 @@ export function Hero({ onOpenCV, onOpenChat }: HeroProps) {
               </button>
 
               <a
-                href={`mailto:${contactInfo.email}`}
-                title={isId ? 'Buka Aplikasi Email' : 'Open Email Client'}
+                href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(contactInfo.email)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                title={isId ? 'Buka di Gmail Web' : 'Open in Gmail Web'}
                 className="w-9 h-9 rounded-full bg-white hover:bg-cyan-50 dark:bg-white/5 dark:hover:bg-cyan-500/20 border border-slate-200 dark:border-white/10 hover:border-cyan-400/40 flex items-center justify-center text-slate-600 hover:text-cyan-600 dark:text-white/70 dark:hover:text-cyan-400 transition-all shadow-sm dark:shadow-none"
               >
                 <ExternalLink className="w-4 h-4" />

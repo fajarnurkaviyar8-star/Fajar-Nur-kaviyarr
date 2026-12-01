@@ -48,7 +48,9 @@ export function Navbar({ onOpenCV, onOpenGuide }: NavbarProps) {
           </a>
           <span className="text-xs text-slate-300 dark:text-white/30 hidden xl:inline">|</span>
           <a
-            href={`mailto:${contactInfo.email}`}
+            href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(contactInfo.email)}`}
+            target="_blank"
+            rel="noopener noreferrer"
             className="hidden xl:flex items-center gap-1.5 text-xs text-slate-500 hover:text-slate-900 dark:text-white/50 dark:hover:text-white/80 transition-colors whitespace-nowrap"
             title={navLabels.emailTitle}
           >
